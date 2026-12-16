@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: 'Lato', sans-serif;
+  background-color: #FAF6F0;
+  color: #1C1C1C;
+}
+
+.hero {
+  background: linear-gradient(to right, #6B1D1D, #C59B27);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  background-color: white;
+  color: #6B1D1D;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #FAF6F0;
+  color: #6B1D1D;
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: 1px solid #C59B27;
+  border-radius: 5px;
+  background-color: #FAF6F0;
+  transition: all 0.3s;
+}
+
+.tab:hover {
+  background-color: #C59B27;
+  color: white;
+}
+
+.tab.active {
+  background-color: #C59B27;
+  color: white;
+}
+
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.reviews {
+  background-color: #FAF6F0;
+  padding: 40px;
+}
+
+.review {
+  border-left: 5px solid #6B1D1D;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.contact {
+  background-color: #FAF6F0;
+  padding: 40px;
+}
+
+.booking-form {
+  margin-top: 30px;
+}
+
+.booking-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #C59B27;
+  border-radius: 5px;
+}
+
+.booking-form button {
+  width: 100%;
+  background-color: #6B1D1D;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.booking-form button:hover {
+  background-color: #C59B27;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .tabs {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .buttons {
+    flex-direction: column;
+  }
+}

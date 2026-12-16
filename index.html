@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <title>Macelleria Martusciello Rosario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <h1>Tradizione e Qualità a Napoli</h1>
+      <p>Da oltre 50 anni selezioniamo carni di altissima qualità</p>
+      <div class="buttons">
+        <a href="tel:+390817671590" class="btn">Chiama Ora</a>
+        <a href="#location" class="btn">Dove Siamo</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <h2>Le Nostre Carni e Specialità</h2>
+    <div class="tabs">
+      <div class="tab active" data-tab="carni">Carni Bovine Selezionate</div>
+      <div class="tab" data-tab="tagli">Tagli Frollati</div>
+      <div class="tab" data-tab="salsicce">Salsicce e Preparati Artigianali</div>
+      <div class="tab" data-tab="pollame">Pollame e Carni Bianche</div>
+    </div>
+    <div class="tab-content">
+      <div class="content" id="carni">
+        <h3>Carni Bovine Selezionate</h3>
+        <p>Selezioniamo bovini allevati in pastura con cura artigianale per garantire un sapore unico.</p>
+      </div>
+      <div class="content" id="tagli">
+        <h3>Tagli Frollati</h3>
+        <p>Tagli artigianali preparati con meticolosa attenzione ai dettagli per una perfetta cottura.</p>
+      </div>
+      <div class="content" id="salsicce">
+        <h3>Salsicce e Preparati Artigianali</h3>
+        <p>Prodotti realizzati con ingredienti naturali e tecniche tramandate da generazioni.</p>
+      </div>
+      <div class="content" id="pollame">
+        <h3>Pollame e Carni Bianche</h3>
+        <p>Selezione di pollame allevato in libertà e carne bianca di alta qualità.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews">
+    <h2>Recensioni Google (4,2/5)</h2>
+    <div class="review">
+      <p><strong>Sofia De Gregorio</strong> (5/5): "Mi sono trovata per caso ad assaggiare i loro prodotti e non li ho più lasciati. Carne succulenta, tenera, gustosa, che si scioglie in bocca."</p>
+    </div>
+    <div class="review">
+      <p><strong>Cliente Google</strong> (5/5): "Qualità, cortesia il titolare molto disponibile e garbato. La carne ottima sapore e profumi di una volta."</p>
+    </div>
+    <div class="review">
+      <p><strong>Cliente Google</strong> (5/5): "La carne migliore che abbia mai mangiato!!"</p>
+    </div>
+  </section>
+
+  <section class="section contact" id="location">
+    <h2>Contatti e Mappa</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2995.89473485725!2d14.258609417070887!3d40.84845888426924!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x133e60c9d84a4123:0x6a82a0907437b93e!2sVia+Marco+Aurelio+110%2C+80126+Napoli+NA!5e0!3m2!1sit!2sit!4v1678579200888!5m2!1sit!2sit" width="100%" height="450" style="border:0;" allowfullscreen=""></iframe>
+    <a href="https://www.google.com/maps/place/Via+Marco+Aurelio+110%2C+80126+Napoli+NA" target="_blank" class="btn">Apri Google Maps</a>
+    <form onsubmit="handleBooking(event)" class="booking-form">
+      <h3>Prenota un Ordine</h3>
+      <label>Nome</label>
+      <input type="text" required>
+      <label>Email</label>
+      <input type="email" required>
+      <label>Data</label>
+      <input type="date" required>
+      <button type="submit" class="btn">Prenota</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
